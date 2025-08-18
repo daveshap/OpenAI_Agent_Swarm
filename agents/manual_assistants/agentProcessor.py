@@ -44,7 +44,7 @@ class AgentProcessor:
                     ctx.lock.acquire()
                     self.log.info("ACQUIRES LOCK")
                     waitingForMessages = False
-                    # self.log.info(f"Recieved: {message}")
+                    # self.log.info(f"Received: {message}")
                     messages.append(message)
                     ctx.client.beta.threads.messages.create(
                         thread_id=self.execution.threadId,

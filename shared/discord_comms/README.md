@@ -84,7 +84,7 @@ For full documentation on creating and inviting Discord bots, see the following 
 
 
 ## Events and Commands
-Some example events and commands are included to demonstrate how commands from the Discord channel are recieved in the bot.
+Some example events and commands are included to demonstrate how commands from the Discord channel are received in the bot.
 
 ### !hello
 Typing `!hello` in the Discord channel will trigger the bot to respond with `Hello!`... or perhaps something else!

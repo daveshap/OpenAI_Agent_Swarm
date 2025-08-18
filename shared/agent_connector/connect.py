@@ -37,7 +37,7 @@ def handleThreadForAgent(agent):
             message = queue.get(block=True)
             if message is not None:
                 waitingForMessages = False
-                # print(f"[{agent['name']}] Recieved: {message}")
+                # print(f"[{agent['name']}] Received: {message}")
                 messages.append(message)
                 client.beta.threads.messages.create(
                     thread_id=thread.id,
